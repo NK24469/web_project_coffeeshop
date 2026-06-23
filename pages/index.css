@@ -5,4 +5,11 @@
   font-family: "Inter", Arial, sans-serif;
   font-size: 16px;
   line-height: 20px;
+  background: #fff;
+  color: #000;
+}
+
+.header {
+  background-image: url(/images/background_header.svg);
+  background-size: cover;
 }
