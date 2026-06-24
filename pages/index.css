@@ -9,6 +9,8 @@
   color: #000;
 }
 
+/* #region Header */
+
 .header {
   background-image: url(/images/background_header.svg);
   background-size: cover;
@@ -121,3 +123,5 @@
   right: 0;
   bottom: 0;
 }
+
+/* #endregion */
