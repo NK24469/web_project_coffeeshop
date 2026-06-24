@@ -12,7 +12,6 @@
 .header {
   background-image: url(/images/background_header.svg);
   background-size: cover;
-  background-color: blueviolet;
   display: flex;
   min-height: 720px;
   max-height: 800px;
@@ -43,6 +42,7 @@
   top: 30px;
   right: 80px;
   margin: 0;
+  padding: 0;
 }
 
 .nav__link {
@@ -64,6 +64,7 @@
   font-size: 58px;
   line-height: 72px;
   letter-spacing: 1px;
+  overflow-x: initial;
 }
 
 .header__span-accent {
@@ -98,7 +99,11 @@
 }
 
 .header__footer {
-  margin: auto 0 0 0;
+  margin-top: auto;
+  position: absolute;
+  bottom: 40px;
+  left: 80px;
+  right: 80px;
 }
 
 .header__paragraph {
@@ -109,4 +114,10 @@
   line-height: 20px;
   color: #838383;
   margin: 0;
+}
+
+.header__paragraph:last-of-type {
+  position: absolute;
+  right: 0;
+  bottom: 0;
 }
