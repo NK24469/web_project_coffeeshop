@@ -3,10 +3,6 @@
   width: 100%;
 }
 
-.reservation__form {
-  margin: 0 auto 120px;
-}
-
 .form__fieldset {
   display: flex;
   flex-direction: column;
