@@ -3,11 +3,11 @@
   background: #0a2850;
   width: 100%;
   overflow: hidden;
+  padding: 60px 80px;
+  position: relative;
 }
 
 .footer__content {
-  padding: 60px 80px 0;
-  position: relative;
   color: #fff;
   display: flex;
   justify-content: space-between;
@@ -34,26 +34,15 @@
 }
 
 .footer__social {
-  position: relative;
-  z-index: 2;
 }
 
 .footer__social-heading {
-  font-family: "Inter";
-  font-style: normal;
-  font-weight: bold;
   font-size: 16px;
-  line-height: 20px;
   margin: 0 0 20px;
   text-align: center;
 }
 
 .footer__list {
-  font-family: "Inter";
-  font-style: normal;
-  font-weight: normal;
-  font-size: 16px;
-  line-height: 20px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -83,11 +72,6 @@
 }
 
 .footer__copyright {
-  font-family: "Inter";
-  font-style: normal;
-  font-weight: normal;
-  font-size: 16px;
-  line-height: 20px;
   color: #fff;
-  margin: 108px auto 60px 80px;
+  margin: 108px auto 0 0;
 }

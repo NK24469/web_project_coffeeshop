@@ -10,8 +10,6 @@
 
 .recipes__title {
   max-width: 580px;
-  font-family: "Inter";
-  font-style: normal;
   font-weight: 500;
   font-size: 44px;
   line-height: 52px;
@@ -21,7 +19,6 @@
 .recipes__subtitle {
   max-width: 438px;
   font-family: "Noto Serif";
-  font-style: normal;
   font-weight: normal;
   font-size: 20px;
   line-height: 30px;
@@ -45,8 +42,6 @@
 }
 
 .recipes__video-caption {
-  font-family: "Inter";
-  font-style: normal;
   font-weight: 500;
   font-size: 20px;
   line-height: 30px;
